@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/nilesh0002/INT428/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/nilesh0002/INT428/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/nilesh0002/INT428/tree/master/0912-sort-an-array) |
+| [0994-rotting-oranges](https://github.com/nilesh0002/INT428/tree/master/0994-rotting-oranges) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nilesh0002/INT428/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nilesh0002/INT428/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1584-min-cost-to-connect-all-points](https://github.com/nilesh0002/INT428/tree/master/1584-min-cost-to-connect-all-points) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0733-flood-fill](https://github.com/nilesh0002/INT428/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/nilesh0002/INT428/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/nilesh0002/INT428/tree/master/1631-path-with-minimum-effort) |
 | [3665-twisted-mirror-path-count](https://github.com/nilesh0002/INT428/tree/master/3665-twisted-mirror-path-count) |
 ## Math
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/nilesh0002/INT428/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nilesh0002/INT428/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
+| [0994-rotting-oranges](https://github.com/nilesh0002/INT428/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/nilesh0002/INT428/tree/master/1631-path-with-minimum-effort) |
 ## Topological Sort
 |  |
