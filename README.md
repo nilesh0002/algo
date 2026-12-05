@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nilesh0002/INT428/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [3665-twisted-mirror-path-count](https://github.com/nilesh0002/INT428/tree/master/3665-twisted-mirror-path-count) |
 ## Math
 |  |
@@ -322,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
@@ -370,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
 ## Linked List
@@ -380,4 +385,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
