@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
+| [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/nilesh0002/INT428/tree/master/0084-largest-rectangle-in-histogram) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -365,5 +367,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
