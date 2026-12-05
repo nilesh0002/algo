@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/nilesh0002/INT428/tree/master/0084-largest-rectangle-in-histogram) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0164-maximum-gap](https://github.com/nilesh0002/INT428/tree/master/0164-maximum-gap) |
+| [0212-word-search-ii](https://github.com/nilesh0002/INT428/tree/master/0212-word-search-ii) |
 | [0239-sliding-window-maximum](https://github.com/nilesh0002/INT428/tree/master/0239-sliding-window-maximum) |
 | [0312-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/nilesh0002/INT428/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/nilesh0002/INT428/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/nilesh0002/INT428/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
 | [0472-concatenated-words](https://github.com/nilesh0002/INT428/tree/master/0472-concatenated-words) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/nilesh0002/INT428/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/nilesh0002/INT428/tree/master/0212-word-search-ii) |
 | [0472-concatenated-words](https://github.com/nilesh0002/INT428/tree/master/0472-concatenated-words) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0064-minimum-path-sum](https://github.com/nilesh0002/INT428/tree/master/0064-minimum-path-sum) |
+| [0212-word-search-ii](https://github.com/nilesh0002/INT428/tree/master/0212-word-search-ii) |
 | [0733-flood-fill](https://github.com/nilesh0002/INT428/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/nilesh0002/INT428/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/nilesh0002/INT428/tree/master/1631-path-with-minimum-effort) |
@@ -447,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
+| [0212-word-search-ii](https://github.com/nilesh0002/INT428/tree/master/0212-word-search-ii) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
 | [0494-target-sum](https://github.com/nilesh0002/INT428/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
