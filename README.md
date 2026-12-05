@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/nilesh0002/INT428/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nilesh0002/INT428/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0684-redundant-connection](https://github.com/nilesh0002/INT428/tree/master/0684-redundant-connection) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/nilesh0002/INT428/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/nilesh0002/INT428/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/nilesh0002/INT428/tree/master/0743-network-delay-time) |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/nilesh0002/INT428/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/nilesh0002/INT428/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/nilesh0002/INT428/tree/master/0733-flood-fill) |
@@ -316,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/nilesh0002/INT428/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
 ## Design
@@ -504,4 +508,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/nilesh0002/INT428/tree/master/1584-min-cost-to-connect-all-points) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/nilesh0002/INT428/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
