@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/nilesh0002/INT428/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nilesh0002/INT428/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/nilesh0002/INT428/tree/master/3934-smallest-unique-subarray) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/nilesh0002/INT428/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/nilesh0002/INT428/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
 | [0472-concatenated-words](https://github.com/nilesh0002/INT428/tree/master/0472-concatenated-words) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0472-concatenated-words](https://github.com/nilesh0002/INT428/tree/master/0472-concatenated-words) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
@@ -369,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nilesh0002/INT428/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
