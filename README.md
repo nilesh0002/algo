@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/nilesh0002/INT428/tree/master/0494-target-sum) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0733-flood-fill](https://github.com/nilesh0002/INT428/tree/master/0733-flood-fill) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0312-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0312-burst-balloons) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/nilesh0002/INT428/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/nilesh0002/INT428/tree/master/0516-longest-palindromic-subsequence) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nilesh0002/INT428/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/nilesh0002/INT428/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/nilesh0002/INT428/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1947-maximum-compatibility-score-sum](https://github.com/nilesh0002/INT428/tree/master/1947-maximum-compatibility-score-sum) |
@@ -546,10 +549,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/nilesh0002/INT428/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/nilesh0002/INT428/tree/master/0494-target-sum) |
 ## Manacher
 |  |
 | ------- |
