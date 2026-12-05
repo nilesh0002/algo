@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nilesh0002/INT428/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nilesh0002/INT428/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/nilesh0002/INT428/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
+| [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/nilesh0002/INT428/tree/master/0516-longest-palindromic-subsequence) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [0686-repeated-string-match](https://github.com/nilesh0002/INT428/tree/master/0686-repeated-string-match) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0312-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0312-burst-balloons) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/nilesh0002/INT428/tree/master/0516-longest-palindromic-subsequence) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nilesh0002/INT428/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -530,4 +533,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/nilesh0002/INT428/tree/master/0207-course-schedule) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
