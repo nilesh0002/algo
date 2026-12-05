@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/nilesh0002/INT428/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/nilesh0002/INT428/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/nilesh0002/INT428/tree/master/0239-sliding-window-maximum) |
 | [0912-sort-an-array](https://github.com/nilesh0002/INT428/tree/master/0912-sort-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/nilesh0002/INT428/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/nilesh0002/INT428/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/nilesh0002/INT428/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
@@ -369,4 +372,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/nilesh0002/INT428/tree/master/0052-n-queens-ii) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
