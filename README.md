@@ -123,15 +123,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/nilesh0002/INT428/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/nilesh0002/INT428/tree/master/0912-sort-an-array) |
+| [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nilesh0002/INT428/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
 |  |
 | ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nilesh0002/INT428/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
+| [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nilesh0002/INT428/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -227,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
+| [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nilesh0002/INT428/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nilesh0002/INT428/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Stack
@@ -397,4 +401,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/nilesh0002/INT428/tree/master/0164-maximum-gap) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
