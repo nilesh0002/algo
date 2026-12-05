@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0164-maximum-gap](https://github.com/nilesh0002/INT428/tree/master/0164-maximum-gap) |
 | [0239-sliding-window-maximum](https://github.com/nilesh0002/INT428/tree/master/0239-sliding-window-maximum) |
+| [0312-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/nilesh0002/INT428/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/nilesh0002/INT428/tree/master/0327-count-of-range-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/nilesh0002/INT428/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/nilesh0002/INT428/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
+| [0312-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0312-burst-balloons) |
 | [0473-matchsticks-to-square](https://github.com/nilesh0002/INT428/tree/master/0473-matchsticks-to-square) |
 | [0516-longest-palindromic-subsequence](https://github.com/nilesh0002/INT428/tree/master/0516-longest-palindromic-subsequence) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
