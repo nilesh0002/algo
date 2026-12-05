@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nilesh0002/INT428/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
 | [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nilesh0002/INT428/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nilesh0002/INT428/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -265,10 +267,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/nilesh0002/INT428/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
 ## Design
 |  |
 | ------- |
@@ -419,4 +423,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/nilesh0002/INT428/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/nilesh0002/INT428/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
