@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/nilesh0002/INT428/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/nilesh0002/INT428/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/nilesh0002/INT428/tree/master/0516-longest-palindromic-subsequence) |
@@ -117,18 +118,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nilesh0002/INT428/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/nilesh0002/INT428/tree/master/0686-repeated-string-match) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nilesh0002/INT428/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/nilesh0002/INT428/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nilesh0002/INT428/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/nilesh0002/INT428/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/nilesh0002/INT428/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
@@ -364,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/nilesh0002/INT428/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -372,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/nilesh0002/INT428/tree/master/3934-smallest-unique-subarray) |
 ## Merge Sort
 |  |
@@ -541,4 +547,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/nilesh0002/INT428/tree/master/0474-ones-and-zeroes) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/nilesh0002/INT428/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
