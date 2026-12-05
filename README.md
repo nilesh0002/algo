@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/nilesh0002/INT428/tree/master/0064-minimum-path-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/nilesh0002/INT428/tree/master/0084-largest-rectangle-in-histogram) |
 | [0139-word-break](https://github.com/nilesh0002/INT428/tree/master/0139-word-break) |
 | [0164-maximum-gap](https://github.com/nilesh0002/INT428/tree/master/0164-maximum-gap) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/nilesh0002/INT428/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/nilesh0002/INT428/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/nilesh0002/INT428/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/nilesh0002/INT428/tree/master/0097-interleaving-string) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
+| [0064-minimum-path-sum](https://github.com/nilesh0002/INT428/tree/master/0064-minimum-path-sum) |
 | [0733-flood-fill](https://github.com/nilesh0002/INT428/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/nilesh0002/INT428/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/nilesh0002/INT428/tree/master/1631-path-with-minimum-effort) |
