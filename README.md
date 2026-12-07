@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/nilesh0002/INT428/tree/master/0037-sudoku-solver) |
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/nilesh0002/INT428/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/nilesh0002/INT428/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/nilesh0002/INT428/tree/master/0064-minimum-path-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/nilesh0002/INT428/tree/master/0084-largest-rectangle-in-histogram) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/nilesh0002/INT428/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/nilesh0002/INT428/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/nilesh0002/INT428/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/nilesh0002/INT428/tree/master/0072-edit-distance) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/nilesh0002/INT428/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/nilesh0002/INT428/tree/master/0053-maximum-subarray) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/nilesh0002/INT428/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/nilesh0002/INT428/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
