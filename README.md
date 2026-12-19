@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/nilesh0002/INT428/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/nilesh0002/INT428/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1947-maximum-compatibility-score-sum](https://github.com/nilesh0002/INT428/tree/master/1947-maximum-compatibility-score-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilesh0002/INT428/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/nilesh0002/INT428/tree/master/2097-valid-arrangement-of-pairs) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nilesh0002/INT428/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nilesh0002/INT428/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [0686-repeated-string-match](https://github.com/nilesh0002/INT428/tree/master/0686-repeated-string-match) |
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilesh0002/INT428/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nilesh0002/INT428/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nilesh0002/INT428/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nilesh0002/INT428/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nilesh0002/INT428/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nilesh0002/INT428/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilesh0002/INT428/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
