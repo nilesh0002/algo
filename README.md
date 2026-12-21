@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilesh0002/INT428/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/nilesh0002/INT428/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/nilesh0002/INT428/tree/master/2104-sum-of-subarray-ranges) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nilesh0002/INT428/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nilesh0002/INT428/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nilesh0002/INT428/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nilesh0002/INT428/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nilesh0002/INT428/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/nilesh0002/INT428/tree/master/3934-smallest-unique-subarray) |
 ## String
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nilesh0002/INT428/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0587-erect-the-fence](https://github.com/nilesh0002/INT428/tree/master/0587-erect-the-fence) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nilesh0002/INT428/tree/master/1352-product-of-the-last-k-numbers) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3360-stone-removal-game](https://github.com/nilesh0002/INT428/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nilesh0002/INT428/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nilesh0002/INT428/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -424,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nilesh0002/INT428/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -648,4 +652,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/nilesh0002/INT428/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Prime Factorization
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Primality Test
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Sieve Theory
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 <!---LeetCode Topics End-->
