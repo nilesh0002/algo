@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0587-erect-the-fence](https://github.com/nilesh0002/INT428/tree/master/0587-erect-the-fence) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/nilesh0002/INT428/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0704-binary-search](https://github.com/nilesh0002/INT428/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/nilesh0002/INT428/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/nilesh0002/INT428/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/nilesh0002/INT428/tree/master/0907-sum-of-subarray-minimums) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/nilesh0002/INT428/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/nilesh0002/INT428/tree/master/0493-reverse-pairs) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nilesh0002/INT428/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0704-binary-search](https://github.com/nilesh0002/INT428/tree/master/0704-binary-search) |
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nilesh0002/INT428/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/nilesh0002/INT428/tree/master/1631-path-with-minimum-effort) |
