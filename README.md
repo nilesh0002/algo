@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/nilesh0002/INT428/tree/master/0208-implement-trie-prefix-tree) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nilesh0002/INT428/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
+| [0791-custom-sort-string](https://github.com/nilesh0002/INT428/tree/master/0791-custom-sort-string) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nilesh0002/INT428/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/nilesh0002/INT428/tree/master/3934-smallest-unique-subarray) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/nilesh0002/INT428/tree/master/0516-longest-palindromic-subsequence) |
 | [0648-replace-words](https://github.com/nilesh0002/INT428/tree/master/0648-replace-words) |
 | [0686-repeated-string-match](https://github.com/nilesh0002/INT428/tree/master/0686-repeated-string-match) |
+| [0791-custom-sort-string](https://github.com/nilesh0002/INT428/tree/master/0791-custom-sort-string) |
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilesh0002/INT428/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nilesh0002/INT428/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nilesh0002/INT428/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/nilesh0002/INT428/tree/master/0472-concatenated-words) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nilesh0002/INT428/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0791-custom-sort-string](https://github.com/nilesh0002/INT428/tree/master/0791-custom-sort-string) |
 | [0912-sort-an-array](https://github.com/nilesh0002/INT428/tree/master/0912-sort-an-array) |
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nilesh0002/INT428/tree/master/1385-find-the-distance-value-between-two-arrays) |
