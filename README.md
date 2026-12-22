@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/nilesh0002/INT428/tree/master/0791-custom-sort-string) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/nilesh0002/INT428/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/nilesh0002/INT428/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilesh0002/INT428/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/nilesh0002/INT428/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nilesh0002/INT428/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nilesh0002/INT428/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nilesh0002/INT428/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilesh0002/INT428/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nilesh0002/INT428/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nilesh0002/INT428/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nilesh0002/INT428/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1268-search-suggestions-system](https://github.com/nilesh0002/INT428/tree/master/1268-search-suggestions-system) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nilesh0002/INT428/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/nilesh0002/INT428/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilesh0002/INT428/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/nilesh0002/INT428/tree/master/0055-jump-game) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/nilesh0002/INT428/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1382-balance-a-binary-search-tree](https://github.com/nilesh0002/INT428/tree/master/1382-balance-a-binary-search-tree) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilesh0002/INT428/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/nilesh0002/INT428/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nilesh0002/INT428/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Stack
@@ -472,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/nilesh0002/INT428/tree/master/0912-sort-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nilesh0002/INT428/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Treap
 |  |
 | ------- |
